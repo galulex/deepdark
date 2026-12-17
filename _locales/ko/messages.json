@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: OLED 다크 모드"
+  },
+  "description": {
+    "message": "모든 웹사이트를 위한 가벼운 다크 모드. OLED 화면에서 완전한 검은색을 표시합니다. 사이트마다 클릭 한 번으로 켜고 끄세요."
+  },
+  "toggle": {
+    "message": "다크 모드 전환"
+  },
+  "on": {
+    "message": "🌙 다크 모드 켜짐"
+  },
+  "off": {
+    "message": "☀️ 다크 모드 꺼짐"
+  },
+  "setup": {
+    "message": "한 단계만 남았습니다"
+  },
+  "setupText": {
+    "message": "Auto Dark Mode for Web Contents를 Enabled로 설정한 후 브라우저를 다시 시작하세요"
+  },
+  "open": {
+    "message": "열기"
+  },
+  "contrast": {
+    "message": "대비"
+  },
+  "evening": {
+    "message": "좋은 저녁이에요"
+  },
+  "sunset": {
+    "message": "일몰 20:41."
+  },
+  "forecast": {
+    "message": "예보 보기"
+  },
+  "tomorrow": {
+    "message": "내일"
+  },
+  "advanced": {
+    "message": "고급"
+  },
+  "windows": {
+    "message": "새 탭을 창으로 열기"
+  }
+}

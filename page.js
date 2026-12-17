@@ -1,6 +1,11 @@
-const host = window.location.hostname
+// iframes follow the top page's blocklist entry, so they opt out of force dark too
+// shortcut: a sandboxed top page reports its origin as 'null' (URL throws, frame stays dark)
+const origins = location.ancestorOrigins
+const host = new URL(origins[origins.length - 1] || location.href).hostname
 const style = document.documentElement.style
 const config = { attributes: false, childList: true, subtree: false }
+const originals = new Map()
+let isLight, observer
 
 const dom = {
   get themeColor() {
@@ -32,24 +37,65 @@ const callback = (element, name, content) => {
 const observe = (isLight) => {
   const observerCallback = isLight ? callback('colorScheme', 'color-scheme', 'only light') : callback('themeColor', 'theme-color', '#000000')
 
-  const observer = new MutationObserver(observerCallback)
+  observer = new MutationObserver(observerCallback)
   observer.observe(document.head, config)
 }
 
-chrome.storage.local.get({ contrast: '1.4', blockListUrls: [] }, ({ blockListUrls, contrast }) => {
-  const isLight = blockListUrls.includes(host)
+const update = () => {
+  chrome.storage.local.get({ contrast: '1.4', blockListUrls: [] }, ({ blockListUrls, contrast }) => {
+    isLight = blockListUrls.includes(host)
 
-  observe(isLight)
-  if (isLight) return setMeta('colorScheme', 'color-scheme', 'only light')
+    restore()
+    pinLight()
+    if (!isLight && window !== window.top) return
 
-  if (dom.contrast === '') dom.contrast = contrast
+    observe(isLight)
+    if (isLight) return setMeta('colorScheme', 'color-scheme', 'only light')
 
-  setMeta('themeColor', 'theme-color', '#000000')
-})
+    if (dom.contrast !== contrast) dom.contrast = contrast
+
+    setMeta('themeColor', 'theme-color', '#000000')
+  })
+}
 
 const setMeta = (element, name, content) => {
   const meta = dom[element]
+  if (!originals.has(meta)) originals.set(meta, meta.isConnected ? meta.content : null)
   meta.name = name
   meta.content = content
   document.head.appendChild(meta)
 }
+
+// Gives the page its own metas back before switching
+const restore = () => {
+  observer?.disconnect()
+  originals.forEach((content, meta) => (content === null ? meta.remove() : (meta.content = content)))
+  originals.clear()
+}
+
+// Force dark still darkens a plain 'light' root, and an iframe set to light, so pin those roots to 'only light'
+// shortcut: cross-origin iframes can't see their frame element, and prefers-color-scheme still reports dark; chrome.debugger's setAutoDarkModeOverride fixes both
+const sheet = new CSSStyleSheet()
+sheet.replaceSync(':root { color-scheme: only light !important }')
+
+const pinLight = () => {
+  sheet.disabled = true // to read the page's own value
+  if (!isLight) return
+
+  if (!document.adoptedStyleSheets.includes(sheet)) document.adoptedStyleSheets.push(sheet)
+  const elements = [document.documentElement, window.frameElement]
+  sheet.disabled = !elements.some((element) => element && getComputedStyle(element).colorScheme === 'light')
+}
+
+// Theme switches. Inline styles on the root are light.css's job, and some pages write them on every scroll
+const themeObserver = new MutationObserver((records) => {
+  if (records.some(({ target, attributeName }) => target === window.frameElement || attributeName !== 'style')) pinLight()
+})
+themeObserver.observe(document.documentElement, { attributes: true })
+if (window.frameElement) themeObserver.observe(window.frameElement, { attributes: true, attributeFilter: ['style', 'class'] })
+document.addEventListener('DOMContentLoaded', pinLight)
+window.addEventListener('load', pinLight)
+
+update()
+chrome.storage.local.onChanged.addListener(update)
+chrome.runtime.onMessage.addListener(() => {}) // tells background.js this tab updates itself

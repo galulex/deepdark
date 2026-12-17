@@ -1,0 +1,24 @@
+适用于所有网站的深色模式，在 OLED 屏幕上呈现纯黑。
+
+设置（只需一次）
+1. 安装 BlaCKout，设置页面会自动打开。
+2. 点击“打开”，将“Auto Dark Mode for Web Contents”设为 Enabled。
+3. 重启浏览器。
+
+要获得纯黑效果，请将系统也设为深色模式。
+
+功能
+• 纯黑背景，让 OLED 像素可以熄灭
+• 一键在某个网站上关闭，再点一下重新开启
+• 即时切换，无需重新加载页面
+• 照片和视频基本保持原来的颜色
+• 对比度滑块，实时预览
+• 快捷键：Alt+Shift+D（Mac 为 Option+Shift+D）
+
+为什么这么小巧
+BlaCKout 使用 Chrome 内置的深色模式，而不是另外添加引擎。
+
+隐私
+没有广告，不收集数据。开源： https://github.com/galulex/deepdark
+
+截图展示的是维基百科条目（CC BY-SA）。

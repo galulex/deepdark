@@ -1,205 +1,199 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>Settings</title>
-  </head>
-  <style type="text/css" media="screen">
-    :root {
-      --accent: #9cd1ff;
-      --bg: #292a2d;
-      --color: white;
-    }
-
-    body {
-      background-color: var(--bg);
-      color: var(--color);
-      padding: 1rem;
-      min-height: 500px;
-      width: 100vw;
-      max-width: 440px;
-    }
-
-    label {
-      user-select: none;
-      cursor: pointer;
-    }
-
-    input {
-      display: inline-block;
-      vertical-align: middle;
-    }
-
-    img {
-      pointer-events: none;
-      user-select: none;
-    }
-
-    button {
-      cursor: pointer;
-      color: var(--accent);
-      padding: 8px 16px;
-      user-select: none;
-      color: var(--accent);
-      font-weight: bold;
-      border: 1px solid #5f6368;
-      border-radius: 4px;
-      background: var(--bg);
-      -webkit-tap-highlight-color: transparent;
-      outline-offset: 1rem;
-      outline-color: transparent;
-      transition: all .3s;
-
-      &:active {
-        background: black linear-gradient(rgba(255, 255, 255, .06), rgba(255, 255, 255, .06));
-        box-shadow: 0 3px 6px 2px rgba(0,0,0,.15);
+    <meta charset="utf-8">
+    <title>BlaCKout settings</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        accent-color: var(--accent);
+        --accent: #9cd1ff;
+        --muted: #9aa0a6;
+        min-height: 100%;
+        background: linear-gradient(#232525, #101113); /* starts as the dialog header */
       }
 
-      &:hover {
-        box-shadow: inset 3px 6px 2px rgba(0, 0, 0, .15);
+      body {
+        box-sizing: border-box;
+        width: 100vw;
+        max-width: 488px;
+        margin: 0;
+        padding: 16px 24px 24px;
+        color: #e8eaed;
+        font: 14px/1.5 system-ui, sans-serif;
+        user-select: none;
       }
 
-      &:focus {
-        outline-offset: 1px;
-        outline-color: var(--accent);
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 0;
+
+        &[hidden] {
+          display: none;
+        }
       }
-    }
 
-    legend {
-      user-select: none;
-      margin: 0;
-    }
+      small {
+        display: block;
+        color: var(--muted);
+        font-size: 13px;
+      }
 
+      button {
+        flex: none;
+        padding: 6px 16px;
+        border: 0;
+        border-radius: 99px;
+        background: var(--accent);
+        color: #10202e;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
 
-    fieldset {
-      border: none;
+        &:hover {
+          background: #bfe1ff;
+        }
+      }
+
+      :focus-visible {
+        outline: 2px solid var(--accent);
+        outline-offset: 3px;
+      }
+
+      label, summary {
+        cursor: pointer;
+      }
+
+      details {
+        margin-top: 16px;
+      }
+
+      summary {
+        width: fit-content;
+        color: var(--muted);
+      }
+
+      input {
+        margin: 0;
+        cursor: pointer;
+      }
 
       input[type="range"] {
-        width: 200px;
-        margin: 0;
-        accent-color: var(--acent);
-        cursor: pointer;
-        outline-offset: 2rem;
-        outline-color: transparent;
-        transition: outline-color .3s, outline-offset .3s;
-        color: var(--accent);
-        height: 4px;
-
-        &:focus {
-          outline-offset: 1rem;
-          outline-color: var(--accent);
-        }
-
-        &::-webkit-slider-runnable-track {
-          height: 10px;
-          margin-bottom: -30px;
-          padding-bottom: 20px;
-          padding-top: 0;
-        }
-
-        &::-webkit-slider-thumb {
-          margin-top: -14px;
-        }
+        display: block;
+        width: 100%;
+        margin-top: 8px;
       }
 
+      input[type="checkbox"] {
+        width: 18px;
+        height: 18px;
+      }
+
+      /* 16px like the slider thumb, so each number is centered under its tick */
       datalist {
         display: flex;
-        flex-direction: row;
         justify-content: space-between;
-        width: 200px;
-        pointer-events: none;
-        user-select: none;
+        color: var(--muted);
+        font-size: 12px;
 
         option {
-          padding: 5px 4px;
+          width: 16px;
+          min-width: 0;
+          padding: 0;
+          text-align: center;
         }
       }
-    }
 
-    input[type="checkbox"] {
-      accent-color: var(--acent);
-      outline-offset: 10px;
-      outline-color: transparent;
-      transition: outline-color .3s, outline-offset .3s;
+      /* A tiny dark web page with the same filters as dark.css */
+      .preview {
+        margin: 16px 0 8px;
+        overflow: hidden;
+        border-radius: 16px;
+        background: #121212;
+        color: #ddd;
+        filter: contrast(var(--contrast, 1));
 
-      &:focus {
-        outline-offset: 2px;
-        outline-color: var(--accent);
+        svg {
+          display: block;
+        }
+
+        section {
+          padding: 16px;
+        }
+
+        h3, p {
+          margin: 0;
+        }
+
+        p {
+          margin-bottom: 12px;
+          color: #999;
+        }
+
+        a {
+          color: var(--accent);
+        }
+
+        div {
+          display: flex;
+          justify-content: space-between;
+          padding: 10px 12px;
+          border-radius: 10px;
+          background: #2a2a2a;
+        }
+
+        svg, a {
+          filter: contrast(calc(1 + (1 - var(--contrast, 1)) / 2));
+        }
       }
-    }
-
-    summary {
-      user-select: none;
-      cursor: pointer;
-      outline-offset: 2rem;
-      outline-color: transparent;
-      transition: outline-color .3s, outline-offset .3s;
-
-      &:focus {
-        outline-offset: 0.5rem;
-        outline-color: var(--accent);
-      }
-    }
-
-    figure.preview {
-      box-sizing: border-box;
-      filter: contrast(var(--contrast, 1));
-      width: 80%;
-      min-height: 200px;
-      box-shadow: inset 0 0 20px 5px black;
-      border-radius: 1rem;
-      border: 1px solid black;
-      background:
-        linear-gradient(90deg, black, transparent),
-        linear-gradient(
-          rgba(255, 0, 0, 1) 0%,
-          rgba(255, 154, 0, 1) 10%,
-          rgba(208, 222, 33, 1) 20%,
-          rgba(79, 220, 74, 1) 30%,
-          rgba(63, 218, 216, 1) 40%,
-          rgba(47, 201, 226, 1) 50%,
-          rgba(28, 127, 238, 1) 60%,
-          rgba(95, 21, 242, 1) 70%,
-          rgba(186, 12, 248, 1) 80%,
-          rgba(251, 7, 217, 1) 90%,
-          rgba(255, 0, 0, 1) 100%
-        );
-      ;
-    }
     </style>
+  </head>
   <body>
-    <p>
-      Enable <button id="settingsLink" type="button">Auto Dark Mode for Web Contents</button> flag
-    </p>
-    <p>
-      <samp>Enabled with selective inversion of non-image elements</samp> is recommended
-    </p>
-    <fieldset>
-      <legend>Contrast</legend>
-      <input type="range" min="1.0" max="1.5" step="0.1" id="contrast" name="contrast" list="contrasts"/>
-      <br>
-      <datalist id='contrasts'>
-        <option value="1.0">0</option>
-        <option value="1.1">1</option>
-        <option value="1.2">2</option>
-        <option value="1.3">3</option>
-        <option value="1.4">4</option>
-        <option value="1.5">5</option>
-      </datalist>
-    </fieldset>
-    <br>
-    <figure class="preview"></figure>
-    <br>
-    <br>
+    <div class="row" id="setup" hidden>
+      <span><span data-i18n="setup"></span><small data-i18n="setupText"></small></span>
+      <button id="settingsLink" type="button" data-i18n="open"></button>
+    </div>
+
+    <label for="contrast" data-i18n="contrast"></label>
+    <input type="range" min="1.0" max="1.5" step="0.1" id="contrast" name="contrast" list="contrasts">
+    <datalist id="contrasts">
+      <option value="1.0">0</option>
+      <option value="1.1">1</option>
+      <option value="1.2">2</option>
+      <option value="1.3">3</option>
+      <option value="1.4">4</option>
+      <option value="1.5">5</option>
+    </datalist>
+
+    <figure class="preview" aria-hidden="true">
+      <svg viewBox="0 0 440 110">
+        <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#233a6b"/><stop offset=".5" stop-color="#c9688a"/><stop offset="1" stop-color="#ffc27a"/></linearGradient>
+        <rect width="440" height="110" fill="url(#sky)"/>
+        <circle cx="300" cy="64" r="18" fill="#ffe9a8"/>
+        <path d="M0 84 75 42 140 74 210 34 285 80 360 54 440 86V110H0Z" fill="#4d3f6e"/>
+        <path d="M0 98 105 77 225 96 345 79 440 100V110H0Z" fill="#1d1b38"/>
+      </svg>
+      <section>
+        <h3 data-i18n="evening"></h3>
+        <p><span data-i18n="sunset"></span> <a data-i18n="forecast"></a></p>
+        <div><span data-i18n="tomorrow"></span><b>18°</b></div>
+      </section>
+    </figure>
+
     <details>
-      <summary>
-        Advanced
-      </summary>
-      <label>
-        <br>
-        <input type="checkbox" name="tab2window" id="tab2window">&nbsp;
-        Open <b>Tab</b> as a new <b>Window</b>
+      <summary data-i18n="advanced"></summary>
+      <label class="row">
+        <span data-i18n="windows"></span>
+        <input type="checkbox" name="tab2window" id="tab2window">
       </label>
     </details>
-    <script src='options.js'></script>
+
+    <!-- Chrome paints "canvas" dark inside a light element only while the flag is on -->
+    <div id="probe" style="color-scheme: light; background-color: canvas" hidden></div>
+
+    <script src="options.js"></script>
   </body>
 </html>

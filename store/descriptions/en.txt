@@ -1,0 +1,24 @@
+Dark mode for every website, with true black for OLED screens.
+
+SETUP (one time)
+1. Install BlaCKout. Its settings open by themselves.
+2. Click Open and set "Auto Dark Mode for Web Contents" to Enabled.
+3. Relaunch the browser.
+
+For true black, also set your system to dark mode.
+
+WHAT YOU GET
+• True black backgrounds, so OLED pixels can switch off
+• One click to turn it off for a site, and one click to turn it back on
+• Switches instantly, without reloading the page
+• Photos and videos keep close to their original colors
+• Contrast slider with a live preview
+• Keyboard shortcut: Alt+Shift+D (Option+Shift+D on Mac)
+
+WHY IT'S SO SMALL
+BlaCKout uses the dark mode already built into Chrome instead of adding its own engine.
+
+PRIVATE
+No ads and no data collection. Open source: https://github.com/galulex/deepdark
+
+Screenshots show Wikipedia articles (CC BY-SA).

@@ -1,0 +1,24 @@
+Mode sombre pour tous les sites, avec un vrai noir pour les écrans OLED.
+
+CONFIGURATION (une seule fois)
+1. Installez BlaCKout. Ses réglages s’ouvrent tout seuls.
+2. Cliquez sur Ouvrir et réglez « Auto Dark Mode for Web Contents » sur Enabled.
+3. Relancez le navigateur.
+
+Pour un vrai noir, activez aussi le mode sombre du système.
+
+CE QUE VOUS OBTENEZ
+• Des fonds vraiment noirs, pour que les pixels OLED puissent s’éteindre
+• Un clic pour le désactiver sur un site, un autre pour le réactiver
+• Changement instantané, sans recharger la page
+• Les photos et vidéos gardent presque leurs couleurs d’origine
+• Curseur de contraste avec aperçu en direct
+• Raccourci clavier : Alt+Shift+D (Option+Shift+D sur Mac)
+
+POURQUOI C’EST SI PETIT
+BlaCKout utilise le mode sombre déjà intégré à Chrome au lieu d’ajouter le sien.
+
+VIE PRIVÉE
+Aucune publicité, aucune collecte de données. Open source : https://github.com/galulex/deepdark
+
+Les captures montrent des articles de Wikipédia (CC BY-SA).

@@ -29,7 +29,3 @@
     color-scheme: light only;
   }
 }
-
-html:has(meta[content='only light']) iframe {
-  color-scheme: only light;
-}

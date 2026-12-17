@@ -1,13 +1,15 @@
 {
   "manifest_version": 3,
-  "name": "BlaCKout",
-  "description": "Enable deep dark mode for web pages and dev tools. Saves energy with OLED screens like on Mac M1 Pro.",
-  "version": "2.0",
+  "name": "__MSG_name__",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "version": "2.1",
   "icons": {
     "128": "128.png"
   },
   "action": {
-    "default_title": "Toggle Dark Mode"
+    "default_icon": "moon.png",
+    "default_title": "__MSG_toggle__"
   },
   "permissions": [
     "storage"
@@ -22,7 +24,13 @@
     {
       "matches": ["https://*/*", "http://*/*"],
       "css": ["dark.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["https://*/*", "http://*/*"],
+      "css": ["light.css"],
       "js": ["page.js"],
+      "all_frames": true,
       "match_about_blank": true,
       "run_at": "document_start"
     }
@@ -32,10 +40,8 @@
     "open_in_tab": false
   },
   "commands": {
-    "toggle": {
-      "suggested_key": "Ctrl+Shift+D",
-      "mac": "Command+Shift+D",
-      "description": "Toggle Dark Mode"
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+D" }
     }
   }
 }

@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout : mode sombre OLED"
+  },
+  "description": {
+    "message": "Mode sombre léger pour tous les sites, avec un vrai noir pour les écrans OLED. Activez-le ou désactivez-le par site en un clic."
+  },
+  "toggle": {
+    "message": "Activer ou désactiver le mode sombre"
+  },
+  "on": {
+    "message": "🌙 Mode sombre activé"
+  },
+  "off": {
+    "message": "☀️ Mode sombre désactivé"
+  },
+  "setup": {
+    "message": "Plus qu’une étape"
+  },
+  "setupText": {
+    "message": "Réglez Auto Dark Mode for Web Contents sur Enabled, puis relancez le navigateur"
+  },
+  "open": {
+    "message": "Ouvrir"
+  },
+  "contrast": {
+    "message": "Contraste"
+  },
+  "evening": {
+    "message": "Bonsoir"
+  },
+  "sunset": {
+    "message": "Coucher du soleil à 20:41."
+  },
+  "forecast": {
+    "message": "Voir la météo"
+  },
+  "tomorrow": {
+    "message": "Demain"
+  },
+  "advanced": {
+    "message": "Avancé"
+  },
+  "windows": {
+    "message": "Ouvrir les nouveaux onglets en fenêtres"
+  }
+}

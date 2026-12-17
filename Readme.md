@@ -23,7 +23,7 @@
 <h2 align="center">🌑 OLED DARK 🌑</h2>
 
 <p align="center">
-  Chrome extension to enable <strong>deep dark mode</strong> for all websites and devtools.<br>
+  Chrome extension to enable <strong>deep dark mode</strong> for all websites.<br>
   Perfect for OLED screens like on Macs M1 Pro, M2, and other OLED displays.
 </p>
 
@@ -33,8 +33,8 @@
 
 ### 🔍 How to Set Up
 
-1. 🚩 Enable force dark mode in [chrome flags](chrome://flags/#enable-force-dark)
-2. 🎯 Recommended setting: `Enable with selective inversion of non-image elements`
+1. 🚩 Open `chrome://flags/#enable-force-dark`
+2. 🎯 Set `Auto Dark Mode for Web Contents` to `Enabled` and relaunch Chrome
 
 ### 📸 See it in Action
 
@@ -47,7 +47,5 @@
 <img width="1294" alt="Dark mode website example 1" src="https://user-images.githubusercontent.com/483482/200828047-f2987bc7-374f-437f-a606-02a4bf73fa55.png">
 
 <img width="1358" alt="Dark mode website example 2" src="https://user-images.githubusercontent.com/483482/200828139-f940fb19-83a9-4ccb-b7ed-8030c7746eee.png">
-
-<img width="951" alt="Dark mode devtools" src="https://user-images.githubusercontent.com/483482/200828339-1e9efb00-bba1-4c59-9121-833ec7c53b82.png">
 </details>
 

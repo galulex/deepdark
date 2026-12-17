@@ -1,0 +1,24 @@
+Dunkelmodus für alle Websites, mit echtem Schwarz für OLED-Displays.
+
+EINRICHTUNG (einmalig)
+1. BlaCKout installieren. Die Einstellungen öffnen sich von selbst.
+2. Auf „Öffnen“ klicken und „Auto Dark Mode for Web Contents“ auf Enabled stellen.
+3. Den Browser neu starten.
+
+Für echtes Schwarz auch das System auf den Dunkelmodus stellen.
+
+DAS BEKOMMST DU
+• Echtes Schwarz als Hintergrund, damit sich OLED-Pixel abschalten können
+• Ein Klick schaltet den Dunkelmodus für eine Website aus, ein weiterer wieder ein
+• Wechselt sofort, ohne die Seite neu zu laden
+• Fotos und Videos behalten nahezu ihre Originalfarben
+• Kontrastregler mit Live-Vorschau
+• Tastenkürzel: Alt+Shift+D (Option+Shift+D auf dem Mac)
+
+WARUM ES SO KLEIN IST
+BlaCKout nutzt den Dunkelmodus, der schon in Chrome steckt, statt einen eigenen mitzubringen.
+
+PRIVAT
+Keine Werbung, keine Datensammlung. Open Source: https://github.com/galulex/deepdark
+
+Die Screenshots zeigen Wikipedia-Artikel (CC BY-SA).

@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: OLED Dark Mode"
+  },
+  "description": {
+    "message": "Tiny dark mode for every website, with true black for OLED screens. Turn it on or off per site in one click."
+  },
+  "toggle": {
+    "message": "Toggle dark mode"
+  },
+  "on": {
+    "message": "🌙 Dark mode on"
+  },
+  "off": {
+    "message": "☀️ Dark mode off"
+  },
+  "setup": {
+    "message": "One step left"
+  },
+  "setupText": {
+    "message": "Set Auto Dark Mode for Web Contents to Enabled, then relaunch the browser"
+  },
+  "open": {
+    "message": "Open"
+  },
+  "contrast": {
+    "message": "Contrast"
+  },
+  "evening": {
+    "message": "Good evening"
+  },
+  "sunset": {
+    "message": "Sunset at 20:41."
+  },
+  "forecast": {
+    "message": "See forecast"
+  },
+  "tomorrow": {
+    "message": "Tomorrow"
+  },
+  "advanced": {
+    "message": "Advanced"
+  },
+  "windows": {
+    "message": "Open new tabs as windows"
+  }
+}

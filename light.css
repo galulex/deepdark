@@ -1,0 +1,11 @@
+/* Whitelisted pages, every frame. Force dark skips an element only if its color-scheme says 'only' */
+
+/* shortcut: inline styles only, elements set to light by a stylesheet stay dark */
+:is(html:has(meta[content='only light']), html:has(meta[content='only light']) *):is([style*='color-scheme: light'], [style*='color-scheme:light']):not(iframe, [style*='light dark']) {
+  color-scheme: only light !important;
+}
+
+/* Not 'only light': force dark inverts every iframe that prefers light, even one that opts out */
+:where(html:has(meta[content='only light'])) iframe {
+  color-scheme: light dark;
+}

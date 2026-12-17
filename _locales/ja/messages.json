@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: OLED ダークモード"
+  },
+  "description": {
+    "message": "すべてのサイトで使える軽量ダークモード。有機EL画面で真の黒を表示します。サイトごとにワンクリックでオン・オフできます。"
+  },
+  "toggle": {
+    "message": "ダークモードを切り替え"
+  },
+  "on": {
+    "message": "🌙 ダークモード オン"
+  },
+  "off": {
+    "message": "☀️ ダークモード オフ"
+  },
+  "setup": {
+    "message": "あと1ステップ"
+  },
+  "setupText": {
+    "message": "Auto Dark Mode for Web Contents を Enabled にして、ブラウザを再起動してください"
+  },
+  "open": {
+    "message": "開く"
+  },
+  "contrast": {
+    "message": "コントラスト"
+  },
+  "evening": {
+    "message": "こんばんは"
+  },
+  "sunset": {
+    "message": "日の入りは20:41。"
+  },
+  "forecast": {
+    "message": "予報を見る"
+  },
+  "tomorrow": {
+    "message": "明日"
+  },
+  "advanced": {
+    "message": "詳細設定"
+  },
+  "windows": {
+    "message": "新しいタブをウィンドウで開く"
+  }
+}

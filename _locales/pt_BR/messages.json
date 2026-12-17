@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: modo escuro OLED"
+  },
+  "description": {
+    "message": "Modo escuro leve para todos os sites, com preto puro para telas OLED. Ative ou desative em cada site com um clique."
+  },
+  "toggle": {
+    "message": "Ativar ou desativar o modo escuro"
+  },
+  "on": {
+    "message": "🌙 Modo escuro ativado"
+  },
+  "off": {
+    "message": "☀️ Modo escuro desativado"
+  },
+  "setup": {
+    "message": "Falta um passo"
+  },
+  "setupText": {
+    "message": "Defina Auto Dark Mode for Web Contents como Enabled e reinicie o navegador"
+  },
+  "open": {
+    "message": "Abrir"
+  },
+  "contrast": {
+    "message": "Contraste"
+  },
+  "evening": {
+    "message": "Boa noite"
+  },
+  "sunset": {
+    "message": "Pôr do sol às 20:41."
+  },
+  "forecast": {
+    "message": "Ver previsão"
+  },
+  "tomorrow": {
+    "message": "Amanhã"
+  },
+  "advanced": {
+    "message": "Avançado"
+  },
+  "windows": {
+    "message": "Abrir novas guias como janelas"
+  }
+}

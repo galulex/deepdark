@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: темний режим для OLED"
+  },
+  "description": {
+    "message": "Легкий темний режим для всіх сайтів зі справжнім чорним для OLED-екранів. Вмикайте й вимикайте на кожному сайті одним кліком."
+  },
+  "toggle": {
+    "message": "Перемкнути темний режим"
+  },
+  "on": {
+    "message": "🌙 Темний режим увімкнено"
+  },
+  "off": {
+    "message": "☀️ Темний режим вимкнено"
+  },
+  "setup": {
+    "message": "Залишився один крок"
+  },
+  "setupText": {
+    "message": "Виберіть Enabled для Auto Dark Mode for Web Contents і перезапустіть браузер"
+  },
+  "open": {
+    "message": "Відкрити"
+  },
+  "contrast": {
+    "message": "Контраст"
+  },
+  "evening": {
+    "message": "Добрий вечір"
+  },
+  "sunset": {
+    "message": "Захід сонця о 20:41."
+  },
+  "forecast": {
+    "message": "Прогноз"
+  },
+  "tomorrow": {
+    "message": "Завтра"
+  },
+  "advanced": {
+    "message": "Додатково"
+  },
+  "windows": {
+    "message": "Відкривати нові вкладки як вікна"
+  }
+}

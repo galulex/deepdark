@@ -1,0 +1,47 @@
+{
+  "name": {
+    "message": "BlaCKout: OLED-Dunkelmodus"
+  },
+  "description": {
+    "message": "Schlanker Dunkelmodus für alle Websites, mit echtem Schwarz für OLED-Displays. Pro Website mit einem Klick an oder aus."
+  },
+  "toggle": {
+    "message": "Dunkelmodus umschalten"
+  },
+  "on": {
+    "message": "🌙 Dunkelmodus an"
+  },
+  "off": {
+    "message": "☀️ Dunkelmodus aus"
+  },
+  "setup": {
+    "message": "Nur noch ein Schritt"
+  },
+  "setupText": {
+    "message": "Auto Dark Mode for Web Contents auf Enabled stellen und den Browser neu starten"
+  },
+  "open": {
+    "message": "Öffnen"
+  },
+  "contrast": {
+    "message": "Kontrast"
+  },
+  "evening": {
+    "message": "Guten Abend"
+  },
+  "sunset": {
+    "message": "Sonnenuntergang um 20:41."
+  },
+  "forecast": {
+    "message": "Zur Vorhersage"
+  },
+  "tomorrow": {
+    "message": "Morgen"
+  },
+  "advanced": {
+    "message": "Erweitert"
+  },
+  "windows": {
+    "message": "Neue Tabs als Fenster öffnen"
+  }
+}

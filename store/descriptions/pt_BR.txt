@@ -1,0 +1,24 @@
+Modo escuro para todos os sites, com preto puro para telas OLED.
+
+CONFIGURAÇÃO (uma única vez)
+1. Instale o BlaCKout. As configurações abrem sozinhas.
+2. Clique em Abrir e defina "Auto Dark Mode for Web Contents" como Enabled.
+3. Reinicie o navegador.
+
+Para ter preto puro, ative também o modo escuro do sistema.
+
+O QUE VOCÊ GANHA
+• Fundos em preto puro, para que os pixels OLED possam se apagar
+• Um clique para desativar em um site e outro para reativar
+• Muda na hora, sem recarregar a página
+• Fotos e vídeos mantêm quase as cores originais
+• Controle de contraste com prévia ao vivo
+• Atalho de teclado: Alt+Shift+D (Option+Shift+D no Mac)
+
+POR QUE É TÃO PEQUENO
+O BlaCKout usa o modo escuro que já vem no Chrome em vez de adicionar o próprio.
+
+PRIVACIDADE
+Sem anúncios e sem coleta de dados. Código aberto: https://github.com/galulex/deepdark
+
+As capturas de tela mostram artigos da Wikipédia (CC BY-SA).
