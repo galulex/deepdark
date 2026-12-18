@@ -2,7 +2,6 @@
 // shortcut: a sandboxed top page reports its origin as 'null' (URL throws, frame stays dark)
 const origins = location.ancestorOrigins
 const host = new URL(origins[origins.length - 1] || location.href).hostname
-const style = document.documentElement.style
 const config = { attributes: false, childList: true, subtree: false }
 const originals = new Map()
 let isLight, observer
@@ -17,11 +16,11 @@ const dom = {
   },
 
   get contrast() {
-    return style.getPropertyValue('--blackout-contrast')
+    return document.documentElement.style.getPropertyValue('--blackout-contrast')
   },
 
   set contrast(val) {
-    style.setProperty('--blackout-contrast', +(val))
+    document.documentElement.style.setProperty('--blackout-contrast', +(val))
   },
 }
 
@@ -95,6 +94,15 @@ themeObserver.observe(document.documentElement, { attributes: true })
 if (window.frameElement) themeObserver.observe(window.frameElement, { attributes: true, attributeFilter: ['style', 'class'] })
 document.addEventListener('DOMContentLoaded', pinLight)
 window.addEventListener('load', pinLight)
+
+// document.open() (pages that decrypt or rebuild themselves) swaps the root and drops our metas
+let root = document.documentElement
+new MutationObserver(() => {
+  if (!document.documentElement || document.documentElement === root) return
+  root = document.documentElement
+  themeObserver.observe(root, { attributes: true })
+  update()
+}).observe(document, { childList: true })
 
 update()
 chrome.storage.local.onChanged.addListener(update)

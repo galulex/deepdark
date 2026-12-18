@@ -23,7 +23,7 @@ async function showState(tabId, { status }, { url }) {
   chrome.action.setTitle({ tabId, title: chrome.i18n.getMessage(isLight ? 'off' : 'on') }).catch(() => {})
 }
 
-const isWebsite = (url) => /^https?:/.test(url)
+const isWebsite = (url) => /^(https?|file):/.test(url)
 
 async function onClick({ id, url }) {
   if (!isWebsite(url)) return
@@ -35,7 +35,8 @@ async function onClick({ id, url }) {
     (index === -1) ? blockListUrls.push(host) : blockListUrls.splice(index, 1)
 
     chrome.storage.local.set({ blockListUrls }, async () => {
-      const tabs = await chrome.tabs.query({ url: `*://${host}/*` })
+      // local files have no hostname, so they share one '' entry
+      const tabs = await chrome.tabs.query({ url: host ? `*://${host}/*` : 'file:///*' })
       tabs.forEach((tab) => showState(tab.id, { status: tab.status }, tab))
     })
     // Pages switch by themselves, except tabs opened before the extension was installed or updated
